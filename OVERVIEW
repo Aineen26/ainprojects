@@ -1,0 +1,61 @@
+## Data‑Driven AI Web App ##
+Tech Stack: FastAPI | Azure | MySQL | HTML/CSS/JavaScript
+
+## Overview
+This project demonstrates how to build a full‑stack AI‑powered web application that integrates:
+
+Web Development (HTML/CSS/JS) for interactive UI and dashboards
+
+Backend APIs (FastAPI) for CRUD operations and AI endpoints
+
+Database (MySQL) for structured data storage and retrieval
+
+Artificial Intelligence (Python ML models) for predictions and insights
+
+Cloud Deployment (Azure) for scalability, security, and real‑world hosting
+
+## Architecture
+---Frontend (HTML/CSS/JS)
+
+User interface for data upload, forms, and visualization
+
+Charts and graphs powered by Chart.js / D3.js
+
+---Backend (FastAPI)
+
+RESTful APIs for data management and AI predictions
+
+Handles authentication, validation, and business logic
+
+---Database (MySQL)
+
+Stores raw datasets, user information, and prediction results
+
+Connected via SQLAlchemy ORM
+
+---AI/ML Layer
+
+Python libraries: Pandas, NumPy, Scikit‑Learn, TensorFlow
+
+Models trained for regression, classification, or forecasting
+
+Integrated into FastAPI endpoints (/predict)
+
+---Deployment (Azure)
+
+FastAPI hosted on Azure App Service
+
+Database managed via Azure Database for MySQL
+
+Optional integration with Azure Machine Learning
+
+## Example Use Case
+AI‑Powered Invoice Manager
+
+Upload invoices via web UI
+
+FastAPI parses and stores data in MySQL
+
+AI model predicts GST compliance or categorizes expenses
+
+Dashboard displays insights with interactive charts
